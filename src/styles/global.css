@@ -25,11 +25,17 @@ a {
     margin: 5px 0px;
 }
 
-/* nav styles */
+/* Blog Styling */ 
+.subtitle {
+  font-size:14pt;
+  font-weight: bold;
+  color:rgb(109, 109, 109);
+}
+
 
 /* nav styles */
 .menu {
-  background-color: #0d0950;
+  background-color: #4b47a1;
   border: none;
   color: #fff;
   font-size: 1.2rem;
@@ -51,7 +57,7 @@ a {
   font-size: 1.2rem;
   font-weight: bold;
   text-transform: uppercase;
-  color: #0d0950;
+  color: #e6e6e6;
 }
 
 .nav-links a:hover,
