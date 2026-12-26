@@ -1,0 +1,27 @@
+---
+const username_gh = "theodorechamp";
+const link_gh = `https://www.github.com/${username_gh}/`;
+
+const username_li = "theodore-champ";
+const link_li = `https://www.linkedin.com/in/${username_li}/`;
+
+
+---
+<style>
+    a {
+        padding: 0.5rem 1rem;
+        color: white;
+        background-color: #4c1d95;
+        text-decoration: none;
+    }
+    footer {
+        display: flex;
+        gap: 1rem;
+        margin-top: 2rem;
+    }
+</style>
+
+<footer>
+  <p>Visit my <a href={link_gh}> Github</a></p>
+  <p>Visit my <a href={link_li}> Linkedin</a></p>
+</footer>

@@ -1,4 +1,8 @@
 ---
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import '../styles/global.css';
+
 const pageName = 'Blog';
 ---
 
@@ -12,9 +16,7 @@ const pageName = 'Blog';
   </head>
 
   <body>
-    <a href="/">Home</a>
-	<a href="/about/">About</a>
-    <a href="/blog/">Blog</a>
+    <Header />
     <h1> {pageName}</h1>
     <p>This is my blog, first entry</p>
 
@@ -22,5 +24,7 @@ const pageName = 'Blog';
       <li><a href="/posts/post-1/">Links to Post 1</a></li>
       <li><a href="/posts/post-2/">Links to Post 2</a></li>
     </ul>
+
+    <Footer />
   </body>
 </html>
