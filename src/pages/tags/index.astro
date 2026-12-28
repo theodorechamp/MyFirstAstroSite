@@ -21,8 +21,30 @@ allPosts.forEach(post =>{
 const pageTitle = "Tag Index";
 ---
 
+
+
 <BaseLayout pageTitle={pageTitle}>
     <ul>
-        {uniqueTags.map((tag) => <BlogPost url={`./${encodeURIComponent(tag)}/`} title={tag}/>)}
+        {uniqueTags.map((tag) =>  (<p class="tag"><a href={`/tags/${encodeURIComponent(tag)}`}>{tag}</a></p>))}
     </ul>
 </BaseLayout>
+
+<style>
+  a {
+    color: #00539F;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .tag {
+    margin: 0.25em;
+    border: dotted 1px #a1a1a1;
+    border-radius: .5em;
+    padding: .5em 1em;
+    font-size: 1.15em;
+    background-color: #F8FCFD;
+  }
+</style>
