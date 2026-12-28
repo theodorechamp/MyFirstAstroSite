@@ -1,0 +1,28 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import BlogPost from "../../components/BlogPost.astro";
+
+const allPosts =    Object.values(
+                    import.meta.glob<{ frontmatter: { tags: string[] }}>
+                    ('../posts/*.md', { eager: true }));
+
+let uniqueTags : string[] = [];
+
+allPosts.forEach(post =>{
+    post.frontmatter.tags.forEach(tag =>{
+        if (!uniqueTags.includes(tag)){
+            uniqueTags.push(tag);
+        }
+    });
+    
+});
+
+
+const pageTitle = "Tag Index";
+---
+
+<BaseLayout pageTitle={pageTitle}>
+    <ul>
+        {uniqueTags.map((tag) => <BlogPost url={`./${encodeURIComponent(tag)}/`} title={tag}/>)}
+    </ul>
+</BaseLayout>

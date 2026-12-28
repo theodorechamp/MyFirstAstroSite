@@ -8,7 +8,7 @@ author: 'Theodore Champ'
 image: 
     url: 'https://docs.astro.build/assets/rose.web'
     alt: 'The astro logo'
-tag: ["astro", "blogging", "learning"]
+tags: ["astro", "blogging", "learning"]
 ---
 
 Welcome to my blog about learning Astro! Here, I will share my learning journey as I build a new website.
