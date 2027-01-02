@@ -1,5 +1,5 @@
 html {
-  background-color: #f1f5f9;
+  background-color: #EDE5E4;
   font-family: sans-serif;
 }
 
@@ -18,7 +18,7 @@ body {
 h1 {
   margin: 1rem 0;
   font-size: 4rem;
-  color: purple;
+  color: #522A27;
 }
 
 a {
@@ -35,7 +35,7 @@ a {
 
 /* nav styles */
 .menu {
-  background-color: #4b47a1;
+  background-color: #B55D57;
   border: none;
   color: #fff;
   font-size: 1.2rem;
@@ -43,13 +43,75 @@ a {
   padding: 5px 10px;
 }
 
-.nav-links {
-  width: 100%;
-  display: none;
-  margin: 0;
+.top-bar {
+  display: flex;
+  justify-content: space-between; /* Pushes logo left, links right */
+  align-items: center;            /* Centers items vertically */
+  /*background-color: #522A27;*/
+  padding: 1rem 2rem;
 }
 
+/* Brand Logo */
+.logo {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Link List */
+.nav-links {
+  display: flex;
+  list-style: none; /* Removes bullet points */
+  gap: 1.5rem;      /* Adds even space between links */
+  align-items: center;
+}
+
+/* Individual Links */
 .nav-links a {
+  color: #522A27;
+  text-decoration: none;
+  font-size: 1rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  text-decoration: underline;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/*.top-bar div{
+  display: flex;
+  grid-auto-flow: column;
+}
+
+.logo div{
+  display:flex;
+  align-self: flex-start;
+  width: auto;
+}
+
+.logo img{
+  display: block;
+  max-width: 100px;
+  height: auto;
+}
+
+.nav-links div{
+  width: 100%;
+  display:  flex;
+  row-gap: 5px;
+  column-gap: 5px;
+  justify-items: flex-end;
+}  */
+
+
+
+/*.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 5px;
+} */
+
+/*.nav-links a {
   display: block;
   text-align: center;
   padding: 10px 0;
@@ -58,18 +120,32 @@ a {
   font-weight: bold;
   text-transform: uppercase;
   color: #e6e6e6;
-}
+  background-color: #B55D57;
+} */
+
+/*.nav-links a {
+  display: block;
+  text-align: right;
+  padding: 10px 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-decoration: underline;
+  text-transform: uppercase;
+  color: #522A27;
+  background-color: #B55D57;
+} */
 
 .nav-links a:hover,
 .nav-links a:focus {
-  background-color: #ff9776;
+  /*background-color: #b4716c;*/
+  color: #8a4844
 }
 
 :has(.menu[aria-expanded="true"]) .nav-links {
   display: unset;
 }
 
-@media screen and (min-width: 636px) {
+/*@media screen and (min-width: 636px) {
   .nav-links {
     margin-left: 5em;
     display: block;
@@ -86,7 +162,7 @@ a {
   .menu {
     display: none;
   }
-}
+}*/
 
 html.dark {
   background-color: #0d0950;

@@ -1,52 +1,70 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 
-const pageTitle = "About Me";
+const pageTitle = "About Ted's Tech Corner";
 
-const identity = {
-    firstName   : "Theodore",
-    country     : "United States",
-    occupation  : "Engineer",
-    hobbies     : ["Petting Linguini", "Patting Linguini"]
-};
 
-const skills = ["Astro","Owning a cat", "Owning a second cat"];
 
-const happy = false;
-const finished = true;
-const goal = 3;
 
-const skillColor = "crimson";
+
 ---
 
 
 
 
 <BaseLayout pageTitle={pageTitle}>
-    <h2>... and my new Astro site!</h2>
+    <h2>Welcome!</h2>
 
-    <p>I am working through Astro's introductory tutorial. This is the second page on my website, and it's the first one I built myself!</p>
+    <p> My name is Theo Champ and I am a Controls Engineer that implements controls systems using primarily Beckhoff PLCs.
+        I also work with NI products sometimes, formerly holding a CLAD certification. I am a big advocate for Structured Text
+        in controls, so if you prefer ladder and more traditional controls programming, I apologize if you find any of this site
+        offensive. This blog is a place for me to collect my thoughts, document my learning, and whatever else I think is
+        interesting. Please browse through the site, check out my socials, and hopefully we can learn something together.
+    </p>
 
-    <p>This site will update as I complete more of the tutorial, so keep checking back and see how my journey is going!</p>
-
-    <p>Here are a few facts about me:</p>
-    <ul>
-    <li>My name is {identity.firstName}.</li>
-    <li>I live in {identity.country} and I work as a {identity.occupation}.</li>
-    {identity.hobbies.length >= 2 &&
-        <li>Two of my hobbies are: {identity.hobbies[0]} and {identity.hobbies[1]}</li>
-    }
-    </ul>
-    <p>My skills are:</p>
-    <ul>
-    {skills.map((skill) => <li class="skill">{skill}</li>)}
-    </ul>
-
-    {happy && <p>I am happy to be learning Astro!</p>}
-
-    {finished && <p>I finished this tutorial!</p>}
-
-    {goal === 3 ? <p>My goal is to finish in 3 days.</p> : <p>My goal is not 3 days.</p>}
+    <h2>Inspiration for starting a blog</h2>
     
+    <p> You may be wondering what causes someone to start a blog in 2027. It's a good question and one I've asked myself several
+        times. I think my motivation mostly comes from wanting to document and share my thoughts and learnings on various 
+        subjects. Additionally, I've found that lots of controls knowledge is often passed down from engineer to engineer. While 
+        I support this tradition, I also think there is lots of value in lowering the barrier of entry in order to enter the field
+        and begin building control systems. Further, in my opinion the documentation for TwinCAT HMI specifically leaves much to be
+        desired. While it does a really good job of getting up and running with a simple system, their converage of building dynamic
+        HMIs that leverage lots of events, Javascript, and libraries (e.g. Reporting and AuditTrail) can be a little lean. I have
+        found these tools to be very powerful to build high performance HMIs that work with many different systems. Many controls
+        engineers are very strong in control design, networking, and electrical knowledge but are weaker in web and scripting skills.
+        Hopefully this blog can provide a kicking off point for strengthing those skills and give ideas for building better, more
+        powerful HMIs
+    </p>
+
+    <h2> About Me</h2>
+    <p>
+        There's more information about me on my Linkedin if you're curious about my employment and education history. But high level,
+        I was very interested in computers and engineering at a young age.I started programming when I was about 12 on a TI-83 
+        calculator because I was bored in math class. I then started learning Java and Python. In 2016 I attended CU Boulder
+        to study chemical engineering. I started pursuing a computer science minor during this time (I would end up not completing
+        it due to some scheduling and chemical engineering being hard reasons). During undergrad I got some work doing Computational 
+        Chemistry work. These calculations would generate 100s of GBs of data so I ended up spending a lot of time in a bash terminal
+        on a red hat server cleaning, analyzing, and visualizing data. After a coworker left our group, I ended up running an ALD reactor
+        for a time mostly trying to improve ceramic durable in a hydrogen environment. As a result I ended up working on the controls 
+        of a few different systems mostly because no one else wanted to and discovered I enjoyed the combination of programming and physical
+        processes. After undergrad I left to work in an RnD position at a company running similar ALD powder coating systems. I was given
+        the lemon system so I spent more of my time fixing it then actually running (granted a large part of this was due to my own 
+        incompetence and prefering to tinker with the system than run it). This did not enthuse my boss but it did result in me changing
+        to the engineering department. Due to the small size of the team, I ended up taking on a process/controls hybrid role. I helped
+        launch a product during this time and supported some existing product offers. Our team eventually grew and I decided to 
+        move into controls full time. As of writing I work mostly on programming and commissioning new systems, with a side hustle of
+        drawing electrical schematics when our electrical team needs help. In my free time, I like to run, bike, and watch movies. I 
+        have a beautiful fiance that is supportive (albiet a little confused) of me having a blog and two cats, Linguini and Howl (see
+        pictures below).
+    </p>
+
+    <p> Insert Picture of Linguini</p>
+    <p> Insert Picture of Howl</p>
+
+    
+
+    <p> <i>Last edit: 12/27/2026</i></p>
+
     
 </BaseLayout>

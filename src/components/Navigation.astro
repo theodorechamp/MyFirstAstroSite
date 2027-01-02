@@ -1,25 +1,23 @@
 ---
+ import logo from "../assets/astro.svg";
 
 ---
 <style>
     a {
-        padding: 0.5rem 1rem;
+        /*padding: 0.5rem 1rem;*/
         color: white;
-        background-color: #4c1d95;
         text-decoration: none;
-        border : 2px solid black;
-        border-radius: 5px;
-    }
-    footer {
-        display: flex;
-        gap: 1rem;
-        margin-top: 2rem;
+        /*border : 2px solid black;*/
+        /*border-radius: 5px;*/
+        
     }
 </style>
-
-<div id="main-menu" class="nav-links">
-    <a href="/">Home</a>
-    <a href="/about/">About Me</a>
-    <a href="/blog/">Blog Articles</a>
-    <a href="/tags/">Topics</a>
-</div>
+<nav id="top-bar" class="top-bar">
+    <img src={logo.src} />
+    <ul id="main-menu" class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/blog/">Blog Articles</a></li>
+        <li><a href="/tags/">Topics</a></li>
+    </ul>
+</nav>
